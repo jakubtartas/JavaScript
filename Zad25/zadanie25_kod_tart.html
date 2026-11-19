@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <title>KOD</title>
+    </head>
+    <body>
+        <script>
+            function okno_zamknij_tartas(){
+            window.close()
+            }
+        </script>
+        <textarea rows="36" cols="100" type="text" readonly> 
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Zadanie 25 - rozpad promieniotwórczy</title>
+        <script>
+            // autor: Tartas
+            function oblicz() {
+                var N0 = parseFloat(prompt("Podaj N0 [sztuk]:", ""));
+                var t = parseFloat(prompt("Podaj t [lat]:", ""));
+                var T12 = parseFloat(prompt("Podaj T1/2 [lat]:", ""));
+
+                var lambda = Math.log(2) / T12;
+                var N = N0 * Math.pow(Math.E, -lambda * t);
+
+                var tekst = "";
+                tekst += "<div style='font-family: Times New Roman, serif; font-size: 52px; color: blue; line-height: 1.5;'>";
+                tekst += "N0=" + N0.toFixed(0) + " [sztuk]<br>";
+                tekst += "t=" + t.toFixed(0) + " [lat]<br>";
+                tekst += "T1/2=" + T12.toFixed(0) + " [lat]<br>";
+                tekst += "Lambda=" + lambda.toFixed(7) + " [1/rok]<br>";
+                tekst += "N=" + N.toFixed(7) + " [sztuk]";
+                tekst += "</div>";
+
+                document.getElementById("wynik").innerHTML = tekst;
+                alert("N0=" + N0 + "\n" + "t=" + t + "\n" + "T1/2=" + T12 + "\n" + "Lambda=" + lambda.toFixed(7) + "\n" + "N=" + N.toFixed(7));
+            }
+        </script>
+    </head>
+    <body onload="oblicz()">
+        <div id="wynik"></div>
+    </body>
+</html>
+        </textarea>
+        <input type="button" value="zamknij okno" onclick="okno_zamknij_tartas()" />
+    </body>
+</html>

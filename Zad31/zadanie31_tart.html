@@ -1,0 +1,33 @@
+<html>
+
+<head>
+    <script type="text/javascript">
+        var czlowiek = {
+            nazwisko: 'Tartas',
+            imie: 'Jakub',
+            zawod: 'Bezrobotnik',
+            pokaz: function () {
+                document.write(this.nazwisko + ' ' + this.imie)
+            }
+        }
+        czlowiek.pokaz();
+        czlowiek.wiek = 17;
+        czlowiek.pokaz_tartas = function () { alert('Wiek: ' + this.wiek + 'lat') }
+        czlowiek.pokaz_tartas(); 
+    </script>
+</head>
+
+<body>
+    <br>
+    Programowanie obiektowe. <br>
+    Obiekt to człowiek<br>
+    Pola:<br>
+    Nazwisko<br>
+    imie<br>
+    zawod<br>
+    metoda: pokaz<br>
+    nowe pole to wiek <br>
+    nowa metoda to pokaz_tartas();<br>
+</body>
+
+</html>

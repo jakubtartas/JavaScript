@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <title>KOD</title>
+    </head>
+    <body>
+        <script>
+            function okno_zamknij_tartas(){
+            window.close()
+            }
+        </script>
+        <textarea rows="36" cols="100" type="text" readonly> 
+<html>
+
+<head>
+    <script type="text/javascript">
+        var Router = {
+            Rodzaj: 'Router',
+            Model: 'RT-AC68U',
+            Data_wydania: '2013',
+            Router_wyswietl_tartas: function () {
+                document.write("<h1>" + this.Rodzaj + ' ' + this.Model + ' ' + this.Data_wydania + "</h1>")
+            }
+        }
+        Router.Router_wyswietl_tartas(); 
+    </script>
+</head>
+
+<body>
+    <br>
+    Programowanie obiektowe. <br>
+    Obiekt to Router<br>
+    Pola:<br>
+    Rodzaj<br>
+    Model<br>
+    Data_wydania<br>
+    metoda: Router_wyswietl_tartas<br>
+</body>
+
+</html>
+        </textarea>
+        <input type="button" value="zamknij okno" onclick="okno_zamknij_tartas()" />
+    </body>
+</html>
+

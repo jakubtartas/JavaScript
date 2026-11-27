@@ -1,0 +1,47 @@
+<html>
+
+<head>
+    <script type="text/javascript">
+        function klient(nazwisko_t, imie_t, zawod_t)//początek konstruktora 
+        {
+            this.nazwisko = nazwisko_t;
+            this.imie = imie_t;
+            this.zawod = zawod_t;
+        }//koniec konstruktora 
+
+        klient.prototype.wypisz = function () //definicja metody w prototypie
+        {
+            alert(this.nazwisko + ' ' + this.imie + ' ' + this.zawod);
+        };
+
+        var osoba1 = new klient("Tartas", "Jakub", "kierowca"); // nowy obiekt osoba1 
+        var osoba2 = new klient("Nowak", "Anna", "sekretarka");
+
+        osoba1.wypisz(); // uruchomienie metody wypisz() dotyczącej osoby1
+        osoba2.wypisz();
+
+        osoba1.wiek = 17;
+
+        osoba1.pokaz_wiek_tartas = function () {
+            alert("Wiek: " + this.wiek + " lat");
+        };
+
+        osoba1.pokaz_wiek_tartas();
+
+        document.write("Dostęp do właściwości:" + "<br>");
+        document.write("Klient pierwszy: " + osoba1.nazwisko + " " + osoba1.imie + " " + osoba1.zawod + ", wiek: " + osoba1.wiek);
+    </script>
+</head>
+
+<body>
+    <br>
+    Programowanie obiektowe
+    <br><br>
+    Obiekt: osoba1 i osoba2<br>
+    Pola konstruktora: nazwisko, imie, zawod<br>
+    Metoda prototypowa: wypisz()<br>
+    Dodatkowe pole obiektu osoba1: wiek<br>
+    Dodatkowa metoda obiektu osoba1: pokaz_wiek_tartas()
+</body>
+
+</html>

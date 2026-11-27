@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Zadanie 29</title>
+</head>
+<body>
+    <h1>Zadanie 29 - pytania teoretyczne</h1>
+
+    <h1>1. W jaki sposób można określić właściwość danego obiektu (dwa sposoby wraz z przykładami)?</h1>
+    <h1>2. W jaki sposób można odwołać się do pól (właściwości) i metod (odpowiedź poniżej)?</h1>
+    <h1>3. Wymień cechy charakterystyczne konstruktora.</h1>
+    <h1>4. Konstruowanie obiektu na podstawie przykładu → obiekt ma trzy pola oraz jedną metodę.</h1>
+    <h1>5. Znaczenie słowa this.</h1>
+    <h1>6. Konstruktor w JS na podstawie przykładu.</h1>
+    <h1>7. Znaczenie słowa kluczowego New wraz z przykładem.</h1>
+    <h1>8. Znaczenie słowa kluczowego prototype wraz z przykładem i opisem (szczególnie ważny tekst pogrubiony).</h1>
+
+    <h2>Odpowiedzi</h2>
+
+    <h1>1. Określanie właściwości obiektu</h1>
+    <p>Właściwość obiektu można ustawić przez zapis z kropką:</p>
+    <p><code>samochod.marka = "Toyota";</code></p>
+    <p>Można też użyć zapisów w nawiasach kwadratowych:</p>
+    <p><code>samochod["kolor"] = "czerwony";</code></p>
+
+    <h1>2. Odwoływanie się do pól i metod</h1>
+    <p>Pola i metody obiektu odczytuje się za pomocą nazwy obiektu oraz kropki:</p>
+    <p><code>samochod.marka;</code> - odwołanie do pola (właściwości)</p>
+    <p><code>samochod.jedz();</code> - wywołanie metody</p>
+    <p>Można również użyć nawiasów kwadratowych:</p>
+    <p><code>samochod["marka"];</code> oraz <code>samochod["jedz"]();</code></p>
+
+    <h1>3. Cechy charakterystyczne konstruktora</h1>
+    <p>Konstruktor jest specjalną funkcją służącą do tworzenia i inicjalizowania obiektów tej samej klasy lub typu.</p>
+    <p>Jego nazwa zwykle zaczyna się wielką literą, a tworząc obiekt używa się przed nim słowa <code>new</code>. Konstruktor może przyjmować argumenty i zwykle przypisywać je do pól obiektu za pomocą słowa <code>this</code>.</p>
+
+    <h1>4. Konstruowanie obiektu z trzema polami i jedną metodą</h1>
+    <p>Przykład prostego obiektu:</p>
+    <p><code>
+        let osoba = {<br>
+        &nbsp;&nbsp;imie: "Jan",<br>
+        &nbsp;&nbsp;nazwisko: "Kowalski",<br>
+        &nbsp;&nbsp;wiek: 20,<br>
+        &nbsp;&nbsp;przedstawSie: function() {<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;return this.imie + " " + this.nazwisko;<br>
+        &nbsp;&nbsp;}<br>
+        };
+    </code></p>
+    <p>Obiekt <code>osoba</code> ma trzy pola: <code>imie</code>, <code>nazwisko</code> i <code>wiek</code> oraz jedną metodę <code>przedstawSie</code>.</p>
+
+    <h1>5. Znaczenie słowa this</h1>
+    <p>Słowo kluczowe <code>this</code> oznacza bieżący obiekt, w którego kontekście wykonywana jest metoda lub konstruktor. Dzięki temu można odwołać się do pól konkretnego obiektu.</p>
+    <p>Przykład: <code>this.imie</code> oznacza właściwość <code>imie</code> bieżącego obiektu.</p>
+
+    <h1>6. Konstruktor w JavaScript</h1>
+    <p><code>
+        function Osoba(imie, nazwisko, wiek) {<br>
+        &nbsp;&nbsp;this.imie = imie;<br>
+        &nbsp;&nbsp;this.nazwisko = nazwisko;<br>
+        &nbsp;&nbsp;this.wiek = wiek;<br>
+        &nbsp;&nbsp;this.przedstawSie = function() {<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;return this.imie + " " + this.nazwisko;<br>
+        &nbsp;&nbsp;};<br>
+        }
+    </code></p>
+
+    <h1>7. Znaczenie słowa new</h1>
+    <p>Słowo kluczowe <code>new</code> tworzy nową instancję obiektu na podstawie konstruktora.</p>
+    <p>Przykład:</p>
+    <p><code>let uczeń = new Osoba("Jan", "Kowalski", 20);</code></p>
+
+    <h1>8. Znaczenie słowa prototype</h1>
+    <p><strong>Prototype jest własnością konstruktora i pozwala dodawać metody oraz właściwości do wszystkich obiektów utworzonych przez ten konstruktor.</strong></p>
+    <p>Przykład:</p>
+    <p><code>
+        Osoba.prototype.przedstawSie = function() {<br>
+        &nbsp;&nbsp;return this.imie + " " + this.nazwisko;<br>
+        };
+    </code></p>
+    <p>Po takim dodaniu metoda <code>przedstawSie</code> będzie dostępna dla wszystkich obiektów utworzonych konstruktem <code>Osoba</code>. Użycie <code>prototype</code> pozwala nie powtarzać tej samej funkcji w każdym obiekcie i oszczędza pamięć.</p>
+</body>
+</html>

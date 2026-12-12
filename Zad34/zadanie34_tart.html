@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pl">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Tartas Z34_JS</title>
+        <style>
+            img {
+                width: 750px;
+                height: auto;
+                border: 2px solid black;
+                box-shadow: 5px 5px 5px rgb(175, 175, 175);
+            }
+
+            textarea {
+                font-size: 16px;
+                border: 2px solid black;
+                box-shadow: 5px 5px 5px rgb(175, 175, 175);
+                resize: none;
+                overflow: hidden;
+            }
+        </style>
+    </head>
+
+<body>
+    <h1>1. Instrukcja Wyboru - Składnia Teoretyczna</h1>
+    <textarea rows="6" cols="50" type="text" readonly>
+if (warunek_logiczny1) { 
+    // instrukcje jeśli warunek_logiczny1 prawdziwy 
+} 
+if (warunek_logiczny2) { 
+    // instrukcje jeśli warunek_logiczny2 prawdziwy 
+}
+    </textarea>
+
+    <h1>2. Instrukcja Wyboru - Schemat Blokowy</h1> 
+    <img src="1schemat.png" alt="Schemat Blokowy Instrukcji Wyboru"><br>
+    <h1>3. Instrukcja Alternatywy - Składnia Teoretyczna</h1>
+    <textarea rows="6" cols="50" type="text" readonly>      
+if (warunek_logiczny) {
+    // instrukcje jeśli warunek_logiczny prawdziwy 
+} else { 
+    // instrukcje jeśli warunek_logiczny fałszywy 
+}
+    </textarea>
+
+    <h1>4. Instrukcja Alternatywy - Schemat Blokowy</h1>
+    <img src="2schemat.png" alt="Schemat Blokowy Instrukcji Alternatywy"><br>
+
+    <h1>5. Operatory Porównania</h1>
+    <textarea rows="7" cols="50" type="text" readonly>
+Operator  Opis                 Przykład
+==        jest równe           2==3   wynik→fałsz
+!=        nie jest równe       2!=3   wynik→prawda
+>         jest większe         25>3   wynik→prawda
+<         jest mniejsze        2<3    wynik→prawda
+>=        większe lub równe    25>=3  wynik→prawda
+<=        mniejsze lub równe   2<=3   wynik→prawda
+    </textarea>
+    <h3>Uwaga do Operatów Porównania</h3>
+    <textarea rows="4" cols="50" type="text" readonly>
+Należy odróżnić == ( dwa razy ) od = (jeden raz)
+== ( dwa razy ) → instrukcja PORÓWNANIA
+= (jeden raz) → instrukcja PRZYPISANIA np. a=5;
+    </textarea>
+
+    <h1>6. Operatory Logiczne</h1>
+    <textarea rows="4" cols="60" type="text" readonly>
+Operator  Opis                 Przykład
+&&        i                    (2==3) && (2<3)   wynik→fałsz
+||        lub                  (2==3) || (2<3)   wynik→prawda
+!         zaprzeczenie         !(2==3)           wynik→prawda
+    </textarea>
+
+</body>
+
+</html>
+<!-- Tartas Z34_JS -->
